@@ -1,0 +1,103 @@
+
+@import "./variables.scss";
+
+// @import "./mixins.scss";
+
+@import "./global.scss";
+
+
+
+
+.hero {
+
+    text-align: center;
+  
+    padding: 4rem 1rem;
+  
+    background: linear-gradient(120deg, $primary-color, $secondary-color);
+  
+    color: rgb(4, 7, 7);
+  
+  
+    .btn {
+  
+      margin-top: 1rem;
+  
+      padding: 0.7rem 1.5rem;
+  
+      background:rgb(8, 226, 237) ;
+  
+      color: $primary-color;
+  
+      border-radius: 8px;
+  
+      font-weight: bold;
+  
+      text-decoration: none;
+  
+  
+      &:hover {
+  
+        background: lighten($secondary-color, 20%);
+  
+        color: rgb(8, 20, 13);
+  
+      }
+  
+    }
+  
+  }
+  
+  
+  .about,
+  
+  .projects,
+  
+  .contact {
+  
+    padding: 3rem 1rem;
+  
+    max-width: 800px;
+  
+    margin: auto;
+    
+    text-align: center;
+  
+    color: rgb(16, 156, 151);
+  
+  }
+  
+  
+  .project-list {
+  
+    display: flex;
+  
+    gap: 1rem;
+  
+    flex-wrap: wrap;
+  
+  
+    .project-card {
+  
+      flex: 1 1 200px;
+  
+      background: white;
+  
+      border: 1px solid #eee;
+  
+      padding: 1rem;
+  
+      border-radius: 10px;
+  
+      text-align: center;
+  
+      box-shadow: 0 3px 6px rgba(212, 185, 208, 0.1);
+
+      
+  
+    }
+  
+  }
+ 
+  
+  

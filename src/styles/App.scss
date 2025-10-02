@@ -1,0 +1,20 @@
+.about, .contact, projects{
+    text-align: center;
+    font-family: 'Courier New','Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; }
+
+    .btn, navbar{
+        border-radius: 8px;
+        background-color: blue;
+        border: none;
+    }
+
+.nav :hover{
+    background-color: beige;
+    transition: 0.6ms;
+}
+
+.project-list{
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.75rem 1;
+}
